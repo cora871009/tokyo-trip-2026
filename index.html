@@ -415,7 +415,7 @@ function upgradeCheckboxes(root){
  });
 }
 // 統計 DAY 0–DAY 7 所有行程內的可勾選項目（包含未切換到的日期）。
-const dayVenueKeys=['kanimatsuri-reserve','bills-shichirigahama-reserve','niimura-reserve','aburu-ikebukuro-reserve','disney-restaurant-booking'];
+const dayVenueKeys=['kanimatsuri-reserve','bills-shichirigahama-reserve','niimura-reserve','aburu-ikebukuro-reserve','disney-restaurant-booking','heshin-northbound-booking','heshin-return-booking'];
 const dayProgressKeys=[...Object.entries(specialChecks).filter(([target])=>['disneyTicketCheck','disneyShowsCheck','disneyGreetingCheck','fujiTourCheck'].includes(target)).flatMap(([,items])=>items.map(([key])=>'tokyo_special_'+key)),...dayVenueKeys.map(key=>'tokyo_venue_'+key),'tokyo_skyliner_ticket'];
 function updateDayProgress(){
  let done=0,excluded=0;
